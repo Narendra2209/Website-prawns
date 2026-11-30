@@ -11,7 +11,16 @@ npm run build      # production build
 npm start          # serve the production build
 ```
 
-Deploy to Vercel, Netlify, or any Node host that runs `npm run build` and then `npm start`.
+`npm run build` exports the whole site as plain static files into the `out/` folder, so it can be hosted on any static host.
+
+### Deploy on Render (Static Site)
+
+| Setting | Value |
+| --- | --- |
+| Build Command | `npm install && npm run build` |
+| Publish Directory | `out` |
+
+The same `out` folder works on Netlify, Cloudflare Pages, GitHub Pages or Vercel.
 
 ## Before going live: replace the placeholders
 
